@@ -4,7 +4,7 @@
 If you own Abiotic Factor on steam, you can find Abiotic Factor Dedicated Server in your library under tools.
 
 ## SteamCMD
-The Dedicated Server tool for Unfortunate Spacemen is downloaded and setup using Valve's Steam server tool, SteamCMD.
+The Dedicated Server tool for Abiotic Factor is downloaded and setup using Valve's Steam server tool, SteamCMD.
 
 1) Download and Install SteamCMD, which can be obtained [here](steam://openurl/https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip)
 
