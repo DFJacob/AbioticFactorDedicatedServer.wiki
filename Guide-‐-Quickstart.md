@@ -1,3 +1,4 @@
+### NOTE: Dedicated Server is currently available for Windows Only
 # Installation
 
 ## Steam Client
