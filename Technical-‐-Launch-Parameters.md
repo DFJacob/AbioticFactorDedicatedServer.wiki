@@ -1,3 +1,4 @@
+### WARNING: Dedicated Servers do not have automatic save backups, make sure you occasionally save your `Saved/SaveGames/Server/Worlds` folder in the event of a game/device crash.
 ## -log -newconsole
 Opens the server with a visible console window to view logs. If these parameters aren't used then the server will launch in the background if ran.
 
