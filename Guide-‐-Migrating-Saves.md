@@ -1,3 +1,4 @@
+### WARNING: Dedicated Servers do not have automatic save backups, make sure you occasionally save your `Saved/SaveGames/Server/Worlds` folder in the event of a game/device crash.
 Singleplayer/Player hosted saves are compatible with dedicated servers, they just need to be moved to the correct folder.
 
 ## Finding The Player Save
