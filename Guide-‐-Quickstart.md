@@ -1,6 +1,6 @@
 ### NOTE: Dedicated Server is currently available for Windows Only
 ### If you are using Linux the community have a [guide](https://github.com/DFJacob/AbioticFactorDedicatedServer/issues/3#issuecomment-2094369127) on how to get it working.
-### WARNING: Dedicated Servers do not have automatic save backups, make sure you occasionally save your `Saved/SaveGames/Server/Worlds` folder in the event of a game/device crash.
+### WARNING: Dedicated Servers do not have automatic save backups, make sure you occasionally backup your `Saved/SaveGames/Server/Worlds` folder in the event of a game/device crash.
 # Installation
 
 ## Steam Client
