@@ -254,7 +254,7 @@ This will determine what penalties the player receives for respawning after deat
 * 4 - Lose All Items Including Hotbar
 * 5 - All Items Are Destroyed
 ***
-### GlobalRecipeUnlocks
+### GlobalRecipeUnlocks - // NOT IMPLEMENTED YET //
 When true, all players will share the same recipe list instead of unlocking recipes individually.
 
 **Default Value:** False
