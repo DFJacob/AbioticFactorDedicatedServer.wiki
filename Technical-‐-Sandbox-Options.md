@@ -4,6 +4,16 @@ Refer to **[Launch Parameters](https://github.com/DFJacob/AbioticFactorDedicated
 
 # List of Options
 ## World
+### GameDifficulty
+Difficulty will determine (for all players) how many enemies may be present in some areas, how aggressive they are, and how fast they react in combat. Setting this to a harder difficulty than Normal will also override dynamic difficulty, which will automatically increase aspects of difficulty when more players are present. If you want a harder challenge when alone in combat or playing singleplayer, increase this value. This can be changed later in the Sandbox Settings of your world save.
+
+**Default Value:** 1
+
+**Options:**
+* 1 - Normal
+* 2 - Hard
+* 3 - Apocalyptic
+***
 ### LootRespawnEnabled
 If true, resources will spontaneously respawn around the Facility. This will not respawn Furniture, however. This is a good setting for public servers, but can cause objects to intersect or float, and will make some resource gathering aspects of the game less important and very unbalanced.
 
@@ -63,6 +73,18 @@ This value determines how effective it is to refrigerate items. This also affect
 
 **Maximum Value:** 2.0
 
+***
+### StorageByTag
+If false, containers will no longer be restricted by item type. Some things, like refrigerators, can only accept food-type items when this option is true.
+
+**Default Value:** True
+***
+### StructuralSupportLimit
+This value will determine how much furniture and other deployables can be stacked until a limit is reached. There are key balance reasons for this, but a lower number can limit some structural creativity. 0 will remove this requirement entirely.
+
+**Default Value:** 5
+
+**Options:**
 ***
 ## Enemy
 ### EnemySpawnRate
@@ -272,4 +294,9 @@ When spawning into the world for the first time, this is the weapon players will
 * 4 - Starter Baton
 * 5 - Pipe Club
 * 6 - Random
+***
+### HostAccessPlayerCorpses
+When true, the host will be able to access the inventory items found in Death Bags, which are typically dropped by players on death. This may vary depending on other Sandbox settings.
+
+**Default Value:** True
 ***
