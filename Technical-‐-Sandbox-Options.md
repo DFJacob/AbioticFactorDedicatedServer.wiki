@@ -44,6 +44,18 @@ Speed multiplier for the Day and Night cycle. A higher number will make clock ti
 **Maximum Value:** 3
 
 ***
+### WeatherFrequency
+This will determine how often weather events are triggered. Even frequent weather still requires the correct progression to trigger, however.
+
+**Default Value:** 3
+
+**Options:**
+* 1 - Never
+* 2 - Infrequent
+* 3 - Normal
+* 4 - Frequent
+* 5 - Daily
+***
 ### SinkRefillRate
 In the world, sinks will passively refill over time, allowing players to drink from them. This value adjusts the time this takes. A higher value will make sinks refill more quickly, and a lower value will make them refill more slowly. Setting this value to zero will disable sink refill, making the game much more challenging.
 
@@ -275,11 +287,6 @@ This will determine what penalties the player receives for respawning after deat
 * 3 - Keep Equipped Items Only
 * 4 - Lose All Items Including Hotbar
 * 5 - All Items Are Destroyed
-***
-### GlobalRecipeUnlocks - // NOT IMPLEMENTED YET //
-When true, all players will share the same recipe list instead of unlocking recipes individually.
-
-**Default Value:** False
 ***
 ### FirstTimeStartingWeapon
 When spawning into the world for the first time, this is the weapon players will receive. This is in addition to starting items from their selected Job.
