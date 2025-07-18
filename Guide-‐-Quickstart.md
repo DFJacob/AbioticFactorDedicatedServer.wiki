@@ -25,11 +25,12 @@ Once you have the server files, navigate to where it's installed.
 1) Create a new txt file called RunServer and place it in` \(Server Install)\AbioticFactor\Binaries\Win64\`
 An example RunServer file is provided in this github.
 
-2) Open RunServer add the following: `AbioticFactorServer-Win64-Shipping.exe -log -newconsole -useperfthreads -NoAsyncLoadingThread -MaxServerPlayers=6 -PORT=7777 -QueryPort=27015 -ServerPassword=YourServerPassword -SteamServerName="Your Server Name"`
+2) Open RunServer add the following: `AbioticFactorServer-Win64-Shipping.exe -log -newconsole -useperfthreads -NoAsyncLoadingThread -MaxServerPlayers=6 -PORT=7777 -QueryPort=27015 -ServerPassword=YourServerPassword -AdminPassword=YourAdminPassword -SteamServerName="Your Server Name"`
 Ensure you replace `YourServerPasword` and `"Your Server Name"` with the correct info.
+If you don't want a password to access the admin menu in-game, remove the `-AdminPassword=` launch parameter
 
 3) Rename `RunServer.txt` to `RunServer.bat`, this allows you to double click it to run the server. Run the server and check if a console window appears.
 
-4) If the above steps have worked, close the server and navigate to `\(Server Install)\AbioticFactor\Saved\SaveGames\Server\Admin.ini`. Edit this file and add your steamid under `[Moderators]`, eg: `Moderator=76561198053306820`
+4) If you didn't use the `-AdminPassword` launch parameter, you will need to manually add your SteamID (Doesn't work for Xbox or Playstation) to the server config. Close the server and navigate to `\(Server Install)\AbioticFactor\Saved\SaveGames\Server\Admin.ini`. Edit this file and add your SteamID under `[Moderators]`, eg: `Moderator=76561198053306820`
 
 5) Use `RunServer` again, if you can't see the server in the server browser you may have to port forward 7777 and 27015
