@@ -3,7 +3,7 @@
 # Installation
 
 ## Steam Client
-If you own Abiotic Factor on steam, you can find Abiotic Factor Dedicated Server in your library under tools.
+If you own Abiotic Factor on Steam, you can find Abiotic Factor Dedicated Server in your library under tools.
 
 ## SteamCMD
 The Dedicated Server tool for Abiotic Factor is downloaded and setup using Valve's Steam server tool, SteamCMD.
