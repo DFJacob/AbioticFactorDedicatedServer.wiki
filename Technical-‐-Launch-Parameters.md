@@ -1,6 +1,15 @@
 ## -log -newconsole
 Opens the server with a visible console window to view logs. If these parameters aren't used then the server will launch in the background if ran.
 
+## -LANOnly=
+Runs the server as LAN Only, which allows the server to be found in-game using the server browser set to LAN Only. Ensure that the network port 14001 isn't blocked on your local network, as that is used to find servers.
+
+## -PlatformLimited=Playstation
+Disables Crossplay and only allows Playstation users to access the server.
+
+## -PlatformLimited=Xbox
+Disables Crossplay and only allows Xbox and Windows Store users to access the server.
+
 ## -MultiHome=
 Allows the server to bind/listen to a specific IP address. This is useful if your server has multiple network adapters/IP addresses, as this allows you to specify an IP for the server to use.
 
@@ -17,13 +26,17 @@ Forces the server to pause to load new assets/level sectors instead of slowly lo
 The game port to use, requires port forwarding.
 
 ## -QUERYPORT=
-The port used for advertising the server on steam, requires port forwarding.
+The port used for advertising the server on steam, not fully required but still recommended.
 
 ## -ServerPassword=
 The server password.
 
+## -AdminPassword=
+Enables users to become a whitelisted admin in-game by typing in the password. **This is separate to the server password.** If this launch param is not used it will disable becoming an admin using a password.
+Recommended for console users, as manual admin whitelisting is only supported for Steam.
+
 ## -SteamServerName=
-The name of the server that will appear in the server browser
+The name of the server that will appear in the server browser.
 
 ## -MaxServerPlayers=
 Max amount of players in the server, minimum 1 maxmimum 24.
