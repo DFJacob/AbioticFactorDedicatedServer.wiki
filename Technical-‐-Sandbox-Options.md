@@ -13,7 +13,7 @@ Difficulty will determine (for all players) how many enemies may be present in s
 * 1 - Normal
 * 2 - Hard
 * 3 - Apocalyptic
-***
+
 ### LootRespawnEnabled
 If true, resources will spontaneously respawn around the Facility. This will not respawn Furniture, however. This is a good setting for public servers, but can cause objects to intersect or float, and will make some resource gathering aspects of the game less important and very unbalanced.
 
@@ -77,7 +77,7 @@ This value determines how fast food spoils. By default, most food will eventuall
 
 ***
 ### RefrigerationEffectivenessMultiplier
-This value determines how effective it is to refrigerate items. This also affects how effective hot items (e.g. a cup of coffee) maintain their heat if they prefer staying warm and are kept in a warm location.
+This value determines how effective it is to refrigerate items. This also affects how effectively hot items (e.g. a cup of coffee) maintain their heat if the item prefers staying warm and are kept in a warm location.
 
 **Default Value:** 1.0
 
@@ -97,6 +97,21 @@ This value will determine how much furniture and other deployables can be stacke
 **Default Value:** 5
 
 **Options:**
+***
+### BridgeSupports
+Bridges require a certain amount of support by default. If you want to just let bridges work with less or NO additional support (besides the initial location the bridge is placed) then you can lower this value.
+
+**Default Value:** 2
+
+**Options:**
+* 0 - No Support Required
+* 1 - 
+* 2 - 
+***
+### HomeWorlds
+Allow Home Worlds to be used in this world. This setting will restrict access (for all scientists) to Home World portal worlds if disabled. This includes free or DLC Home Worlds, such as Torii.
+
+**Default Value:** True
 ***
 ## Enemy
 ### EnemySpawnRate
@@ -130,7 +145,7 @@ This value will determine how damaging enemies are, as a multiplier of their dam
 
 ***
 ### EnemyDeployableDamageMultiplier
-This value will determine how much damage enemies do to deployables, as a multiplier of their damage. Setting this lower will make bases more impervious to enemy attacks. Setting this to zero may cause enemies to get stuck or be unable to threaten player bases properly.
+This value will determine how much damage enemies do to deployables, as a multiplier of their damage. Setting this lower will make bases more resistant to enemy attacks.
 
 **Default Value:** 1.0
 
@@ -288,6 +303,9 @@ This will determine what penalties the player receives for respawning after deat
 * 4 - Lose All Items Including Hotbar
 * 5 - All Items Are Destroyed
 ***
+
+**Default Value:** False
+***
 ### FirstTimeStartingWeapon
 When spawning into the world for the first time, this is the weapon players will receive. This is in addition to starting items from their selected Job.
 
@@ -304,6 +322,11 @@ When spawning into the world for the first time, this is the weapon players will
 ***
 ### HostAccessPlayerCorpses
 When true, the host will be able to access the inventory items found in Death Bags, which are typically dropped by players on death. This may vary depending on other Sandbox settings.
+
+**Default Value:** True
+***
+### AllowCharacterReset
+There are some methods in the world to allow players to reset their jobs, skills, and traits later in the game. By disabling this, you remove the ability for scientists to change their mind later on.
 
 **Default Value:** True
 ***
