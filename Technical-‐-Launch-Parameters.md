@@ -4,6 +4,9 @@ Opens the server with a visible console window to view logs. If these parameters
 ## -LANOnly=
 Runs the server as LAN Only, which allows the server to be found in-game using the server browser set to LAN Only. Ensure that the network port 14001 isn't blocked on your local network, as that is used to find servers.
 
+## -PlatformLimited=PC
+Disables Crossplay and only allows Steam users to access the server.
+
 ## -PlatformLimited=Playstation
 Disables Crossplay and only allows Playstation users to access the server.
 
