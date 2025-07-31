@@ -1,3 +1,5 @@
+### WARNING: Do not -NOSTEAM when running your server
+
 ## -log -newconsole
 Opens the server with a visible console window to view logs. If these parameters aren't used then the server will launch in the background if ran.
 
