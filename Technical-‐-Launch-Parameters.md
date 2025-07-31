@@ -18,7 +18,8 @@ Allows the server to bind/listen to a specific IP address. This is useful if you
 
 ## -UseLocalIPs
 Similar to MultiHome, but more generic/without an input for IP. Allows the server to also bind to local IPs. If you have issues connecting to your server locally this can be added as a troubleshooting step.
-**This may also break joining from internet, so also remove this if you have trouble joining through the server browser or join code**
+
+### **This may also break joining from internet, so also remove this if you have trouble joining through the server browser or join code**
 
 ## -useperfthreads
 Forces the server to use performance threads on the CPU. This is optional but has been used during development tested and is currently recommended.
