@@ -1,4 +1,4 @@
-# PS5, Xbox and Windows Gamepass Saves are not supported on dedicated servers
+### NOTE: PS5, Xbox and Windows Gamepass Saves are not supported on dedicated servers
 
 Steam Singleplayer/Player hosted saves are compatible with dedicated servers, they just need to be moved to the correct folder.
 
