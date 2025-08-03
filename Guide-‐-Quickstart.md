@@ -2,10 +2,10 @@
 ### If you are using Linux the community have a [guide](https://github.com/DFJacob/AbioticFactorDedicatedServer/issues/3#issuecomment-2094369127) on how to get it working.
 # Installation
 
-## Steam Client
+## Option 1: Steam Client
 If you own Abiotic Factor on Steam, you can find Abiotic Factor Dedicated Server in your library under tools.
 
-## SteamCMD
+## Option 2: SteamCMD (Recommended)
 The Dedicated Server tool for Abiotic Factor is downloaded and setup using Valve's Steam server tool, SteamCMD.
 
 1) Download and Install SteamCMD, which can be obtained [here](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip)
