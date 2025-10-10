@@ -10,4 +10,5 @@ If you have any issues creating a dedicated server you can post the issue **[her
 If you would prefer to rent one from an external server provider, below is a list of verified hosts:
 * **[GPORTAL](https://www.g-portal.com/abiotic-factor)**
 * **[Survival Servers](https://www.survivalservers.com/services/game_servers/abiotic_factor/)**
+* **[BisectHosting](https://www.bisecthosting.com/abiotic-factor-server-hosting)**
 * **[Game Host Bros](https://www.gamehostbros.com/abiotic-factor-server-hosting)**
