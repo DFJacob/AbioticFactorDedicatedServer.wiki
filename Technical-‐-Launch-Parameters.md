@@ -27,7 +27,7 @@ Similar to MultiHome, but more generic/without an input for IP. Allows the serve
 Forces the server to use performance threads on the CPU. This is optional but has been used during development tested and is currently recommended.
 
 ## -DisableAsyncLoadingThread
-Forces the server to pause to load new assets/level sectors instead of slowly loading them. This is optional but is not currently recommended after server community feedback. This option used to be called `DisableAsyncLoadingThread`.
+Forces the server to pause to load new assets/level sectors instead of slowly loading them. This is optional but is not currently recommended after server community feedback. This option used to be called `-DisableAsyncLoadingThread`.
 
 ## -PORT=
 The game port to use, requires port forwarding.
