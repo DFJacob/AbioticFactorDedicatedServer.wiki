@@ -3,6 +3,7 @@ Refer to **[SandboxSettings.ini](https://github.com/DFJacob/AbioticFactorDedicat
 Refer to **[Launch Parameters](https://github.com/DFJacob/AbioticFactorDedicatedServer/wiki/Technical-%E2%80%90-Launch-Parameters#-sandboxinipath)** on how to override the ini file location.
 
 # List of Options
+## World
 ### GameDifficulty
 Difficulty will determine (for all players) how many enemies may be present in some areas, how aggressive they are, and how fast they react in combat. Setting this to a harder difficulty than Normal will also override dynamic difficulty, which will automatically increase aspects of difficulty when more players are present. If you want a harder challenge when alone in combat or playing singleplayer, increase this value. This can be changed later in the Sandbox Settings of your world save.
 
