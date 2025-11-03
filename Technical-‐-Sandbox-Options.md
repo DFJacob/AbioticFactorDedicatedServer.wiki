@@ -3,7 +3,6 @@ Refer to **[SandboxSettings.ini](https://github.com/DFJacob/AbioticFactorDedicat
 Refer to **[Launch Parameters](https://github.com/DFJacob/AbioticFactorDedicatedServer/wiki/Technical-%E2%80%90-Launch-Parameters#-sandboxinipath)** on how to override the ini file location.
 
 # List of Options
-## World
 ### GameDifficulty
 Difficulty will determine (for all players) how many enemies may be present in some areas, how aggressive they are, and how fast they react in combat. Setting this to a harder difficulty than Normal will also override dynamic difficulty, which will automatically increase aspects of difficulty when more players are present. If you want a harder challenge when alone in combat or playing singleplayer, increase this value. This can be changed later in the Sandbox Settings of your world save.
 
@@ -13,7 +12,13 @@ Difficulty will determine (for all players) how many enemies may be present in s
 * 1 - Normal
 * 2 - Hard
 * 3 - Apocalyptic
+***
+### HardcoreMode
+If enabled, characters only have one life and difficulty is forced to Apocalyptic. This is for those looking for a greater challenge. If a scientist dies, they can spectate other scientists or quit the game. Admins can choose to revive scientists if required.
 
+**Default Value:** False
+***
+## World
 ### LootRespawnEnabled
 If true, resources will spontaneously respawn around the Facility. This will not respawn Furniture, however. This is a good setting for public servers, but can cause objects to intersect or float, and will make some resource gathering aspects of the game less important and very unbalanced.
 
@@ -113,6 +118,16 @@ Allow Home Worlds to be used in this world. This setting will restrict access (f
 
 **Default Value:** True
 ***
+### TaintedSinkWater
+If true, sink (or similar) water sources that would be clean, drinkable water, will instead be tainted water. This will increase difficulty.
+
+**Default Value:** False
+***
+### RadiationDealsDamage
+If true, radiation will actively deal damage to health. This will greatly increase difficulty.
+
+**Default Value:** False
+***
 ## Enemy
 ### EnemySpawnRate
 This value determines how frequently enemies respawn. A lower value will increase enemy respawn timers, whereas a higher value will cause enemies to respawn more quickly than normal.
@@ -164,6 +179,18 @@ This multiplier will determine how fast enemies detect players. If set above 1, 
 **Maximum Value:** 3.0
 
 ***
+### EnemyAccuracy
+This setting determines how accurate enemies are, on average. Higher accuracy primarily means the enemies will tend to group their shots tighter on their target.
+
+**Default Value:** 2
+
+**Options:**
+* 0 - Pathetic
+* 1 - Low
+* 2 - Default
+* 3 - High
+* 4 - Precise
+***
 ## Player
 ### DamageToAlliesMultiplier
 This value will determine how much damage players do to other players, as a proportion of normal damage. If a weapon deals 10 damage, a value of 10% will mean players receive 1 damage instead. If you want to allow players to engage in player vs. player combat, this value will need to be 100% or higher.
@@ -214,6 +241,13 @@ This value is a multiplier and determines how fast Continence drains. A higher n
 
 **Maximum Value:** 2.0
 
+***
+### BonusPerkPoints
+This will determine how many additional perk points are available on top of the points given by each selected job. Negative values will deduct available points.
+
+**Default Value:** 0
+
+**Options:**
 ***
 ### PlayerXPGainMultiplier
 This value is a multiplier and determines how fast XP is gained by players. Above 1 will cause XP to be gained at a higher rate, while below 1 will cause XP to be gained slower. Setting this to 0 will disable the ability for players to level up skills at all.
@@ -327,6 +361,23 @@ When true, the host will be able to access the inventory items found in Death Ba
 ***
 ### AllowCharacterReset
 There are some methods in the world to allow players to reset their jobs, skills, and traits later in the game. By disabling this, you remove the ability for scientists to change their mind later on.
+
+**Default Value:** True
+***
+### BaseInventorySize
+Set the default inventory size when no backpack is equipped. This can make low-end backpacks less useful, but weight reduction from backpacks will still apply.
+
+**Default Value:** 12
+
+**Options:**
+***
+### PlayerFurnitureDestruction
+If true, player-built furniture will be destroyed when it reaches zero durability. If false, it will simply package, making it easier to rebuild after an attack.
+
+**Default Value:** False
+***
+### AllowIronMode
+REQUIRES HARDCORE MODE. If true, players will have access to a starting job called Iron Mode, which will make the game much more difficult, including few perk points, less perks, no health regen and cannot receive recipes from other players.
 
 **Default Value:** True
 ***
