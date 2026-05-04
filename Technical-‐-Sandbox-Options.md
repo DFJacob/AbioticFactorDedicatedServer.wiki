@@ -119,6 +119,11 @@ Allow Home Worlds to be used in this world. This setting will restrict access (f
 
 **Default Value:** True
 ***
+### InvisibleRadiation
+If true, radiation will not show any sort of screen effect, requiring scientists to use Geiger Counters to track radiation in an area. This will increase difficulty.
+
+**Default Value:** False
+***
 ### TaintedSinkWater
 If true, sink (or similar) water sources that would be clean, drinkable water, will instead be tainted water. This will increase difficulty.
 
@@ -165,7 +170,7 @@ This value will determine how much damage enemies do to deployables, as a multip
 
 **Default Value:** 1.0
 
-**Minimum Value:** 0.1
+**Minimum Value:** 0
 
 **Maximum Value:** 5.0
 
