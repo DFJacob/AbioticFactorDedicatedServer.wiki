@@ -197,6 +197,16 @@ This setting determines how accurate enemies are, on average. Higher accuracy pr
 * 3 - High
 * 4 - Precise
 ***
+### ApocalypticAbilities
+If true, allows all enemies to use their apocalyptic abilities even if apocalyptic difficulty is not enabled.
+
+**Default Value:** False
+***
+### MaximizeEnemySpawns
+All spawn points for enemies will be enabled regardless of difficulty setting or how many players are in your world.
+
+**Default Value:** False
+***
 ## Player
 ### DamageToAlliesMultiplier
 This value will determine how much damage players do to other players, as a proportion of normal damage. If a weapon deals 10 damage, a value of 10% will mean players receive 1 damage instead. If you want to allow players to engage in player vs. player combat, this value will need to be 100% or higher.
@@ -342,9 +352,6 @@ This will determine what penalties the player receives for respawning after deat
 * 3 - Keep Equipped Items Only
 * 4 - Lose All Items Including Hotbar
 * 5 - All Items Are Destroyed
-***
-
-**Default Value:** False
 ***
 ### FirstTimeStartingWeapon
 When spawning into the world for the first time, this is the weapon players will receive. This is in addition to starting items from their selected Job.
