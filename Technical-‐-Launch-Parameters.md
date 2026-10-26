@@ -72,7 +72,7 @@ The override path is relative to the `\Saved\` folder eg. `-SandboxIniPath=Confi
 # Mods
 
 ## -Mods=
-The list of mods the server will run with, you can find the ID for a mod at [mod.io](https://mod.io/g/abiotic-factor). `Example is -Mods=6472275;6472552;6456360`
+The list of mods the server will run with, you can find the ID for a mod at [mod.io](https://mod.io/g/abiotic-factor). Example is `-Mods=6472275;6472552;6456360`
 If you include a mod that requires dependencies, but don't list those mods too, they will download too if you also use the `-ModioToken=` launch param. Otherwise it is up to you to make sure your list of mods will work correctly.
 
 ## -ModioToken=
