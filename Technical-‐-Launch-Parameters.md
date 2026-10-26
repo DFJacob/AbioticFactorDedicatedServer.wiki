@@ -1,5 +1,7 @@
 ### WARNING: Do not -NOSTEAM when running your server
 
+# General
+
 ## -log -newconsole
 Opens the server with a visible console window to view logs. If these parameters aren't used then the server will launch in the background if ran.
 
@@ -42,6 +44,10 @@ The server password.
 Enables users to become a whitelisted admin in-game by typing in the password. **This is separate to the server password.** If this launch param is not used it will disable becoming an admin using a password.
 Recommended for console users, as manual admin whitelisting is only supported for Steam.
 
+
+
+# Config
+
 ## -SteamServerName=
 The name of the server that will appear in the server browser.
 
@@ -62,3 +68,44 @@ The override path is relative to the `\Saved\` folder eg. `-SandboxIniPath=Confi
 Override path for the Admin.ini config. By default this file exists in `\(Server Install)\AbioticFactor\Saved\SaveGames\Server\Admin.ini`
 
 The override path is relative to the `\Saved\` folder eg. `-SandboxIniPath=Config\WindowsServer\Server1Admin.ini`
+
+# Mods
+
+## -Mods=
+The list of mods the server will run with, you can find the ID for a mod at [mod.io](https://mod.io/g/abiotic-factor). `Example is -Mods=6472275;6472552;6456360`
+If you include a mod that requires dependencies, but don't list those mods too, they will download too if you also use the `-ModioToken=` launch param. Otherwise it is up to you to make sure your list of mods will work correctly.
+
+## -ModioToken=
+The modio personal account token created from your account [here](https://mod.io/me/access#tokens). Without a token the server will need to re-download the mods every time the server starts.
+
+**WARNING:** Don't share your modio token with anyone.
+
+## -ModsDir=
+**Requires -ModioToken= to work.**
+Allows a specific folder to be set for the mod download location.
+
+Default is `AbioticFactor\Saved\mod.io`
+
+## -ModInstallTimeout=
+Allows a custom wait time for mod downloads to finish before failing.
+
+Default is `900` seconds.
+
+## -OverrideModWarnings
+Will bypass any warnings in the server log about modding that would otherwise stop the server from starting up and running.
+
+**WARNING:** Only use this if you know what you are doing.
+
+## -SideloadMods
+**For Advanced Users Only**
+Skips downloading mods through modio and allows pre-downloaded mods to mount from disk. `-Mods=` is still required but only for specifying what mods there will be.
+
+This feature was added for Game Server Providers, you are free to use this but troubleshooting support for this will be limited.
+
+## -SideloadModsPath=
+**For Advanced Users Only**
+Used with `-SideloadMods` to specify the mods folder.
+
+Default location is `AbioticFactor\Mods`
+
+This feature was added for Game Server Providers, you are free to use this but troubleshooting support for this will be limited.
