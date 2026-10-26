@@ -19,6 +19,11 @@ If enabled, characters only have one life and difficulty is forced to Apocalypti
 
 **Default Value:** False
 ***
+### AllowLocalOnlyMods
+When true, players can join with their own local only cosmetic mods enabled.
+
+**Default Value:** True
+***
 ## World
 ### LootRespawnEnabled
 If true, resources will spontaneously respawn around the Facility. This will not respawn Furniture, however. This is a good setting for public servers, but can cause objects to intersect or float, and will make some resource gathering aspects of the game less important and very unbalanced.
