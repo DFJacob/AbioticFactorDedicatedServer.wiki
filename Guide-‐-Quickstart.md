@@ -34,3 +34,25 @@ If you don't want a password to access the admin menu in-game, remove the `-Admi
 4) If you didn't use the `-AdminPassword` launch parameter, you will need to manually add your SteamID (Doesn't work for Xbox or Playstation) to the server config. Close the server and navigate to `\(Server Install)\AbioticFactor\Saved\SaveGames\Server\Admin.ini`. Edit this file and add your SteamID under `[Moderators]`, eg: `Moderator=76561198053306820`
 
 5) Use `RunServer` again, if you can't see the server in the server browser you may have to port forward 7777 and 27015
+
+# Mods
+
+After configuring your server, you can set it up with mods if you want.
+
+1) Open `RunServer.bat` in a text editor to edit (If you have trouble, rename it back to `RunServer.txt` during this).
+
+2) Log into an account at [mod.io](https://mod.io/) (Create a new account if you need) and navigate to the [personal access token](https://mod.io/me/access#tokens) page in your profile settings.
+
+3) Generate a new personal access token, keep it secret to yourself and copy it to your clipboard.
+
+4) Add it to your `RunServer` launch params as `-ModioToken=<token>`. It is a long token so make sure you paste all of it and make sure there is no space between the `=` and the start of the token.
+
+5) Go to the [list of mods](https://mod.io/g/abiotic-factor/m?_sort=-date_live) and copy the `# ID` of mods you want to add to your server.
+
+6) Add it to your `RunServer` launch params after the token like this `-Mods=6472275;6472552;6456360`, using `;` to separate mod entries.
+
+7) Save your `RunServer`, rename back to `RunServer.bat` if needed.
+
+8) Run the server and watch the log for any errors, if there are issues it should tell you how to fix them.
+
+See [**Technical ‐ Launch Parameters**](https://github.com/DFJacob/AbioticFactorDedicatedServer/wiki/Technical-%E2%80%90-Launch-Parameters#mods) for more information about how to configure mods.
